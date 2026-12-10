@@ -1,0 +1,2 @@
+[console_scripts]
+coach = agent2.cli:main
